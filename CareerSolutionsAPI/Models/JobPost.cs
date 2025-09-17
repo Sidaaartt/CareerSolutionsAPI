@@ -1,8 +1,9 @@
-﻿
+﻿using System.ComponentModel.DataAnnotations;
 namespace CareerSolutionsAPI.Models
 {
     public class JobPost
     {
+        [Key]
         public int JobPostId { get; set; }
         public int EmployerId { get; set; }
         public string Title { get; set; } = "";

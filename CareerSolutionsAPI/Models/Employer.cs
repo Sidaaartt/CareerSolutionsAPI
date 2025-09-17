@@ -1,7 +1,9 @@
-﻿namespace CareerSolutionsAPI.Models
+﻿using System.ComponentModel.DataAnnotations;
+namespace CareerSolutionsAPI.Models
 {
     public class Employer
     {
+        [Key]
         public int EmployerId { get; set; }
         public int UserId { get; set; }
         public string CompanyName { get; set; } = "";
